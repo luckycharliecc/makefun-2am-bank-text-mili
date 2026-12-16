@@ -12,7 +12,7 @@
 python3 -P -s main.py
 ```
 
-Writes the one-line bank text to `/output/entry.txt`. Pure standard library, nothing to install.
+Writes the one-line bank text (107 characters) to `/output/entry.txt`. Pure standard library, nothing to install.
 
 ---
 
